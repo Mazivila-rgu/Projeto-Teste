@@ -5,7 +5,8 @@ mulheres = 0
 idade = 0
 homemvelho = 0
 b = 0
-while b < 3:
+opcao = " "
+while True:
   b += 1
   print("{}ª Pessoa".format(b))
   nome = input("Qual é o nome:")
@@ -20,7 +21,10 @@ while b < 3:
 
   if sexo == "F" and idade < 18:
     mulheres += 1
-
+  while opcao not in "NS":
+    opcao = str(input("Deseja continuar? [S/N]"))
+  if opcao == "N":
+    break
 idademedia = idadetotal / b
 print("""O home mais velho é {}
 A idade media é {}
