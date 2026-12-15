@@ -14,6 +14,8 @@ O programa:
 
 Por adicionar:
 1. Limetes minimo e maximo de média
+2. Alterar busca por índice por busca por nome do aluno 
+3. Adicionar uma base de dados
 
 Aprendizados:
 1. Se prente mostrar quantas termos existem numa lista,

@@ -1,17 +1,5 @@
-opcao = "S"
-cont = 0
-#while opcao != "N":
-num = int(input("Digite o numero"))
-maior = menor = num
-while opcao == "S":
-  cont += 1
-
-  if num > maior:
-    maior = num
-  elif num < menor:
-    menor = num
-  opcao = str(input("Deseja continuar?").upper())
-  if opcao == "S":
-    num = int(input("Digite um novo numero"))
-print(maior)
-print(menor)
+jogo = ("3","6","76","77","5")
+#print(sorted(jogo))
+for i in jogo:
+  print(i)
+print("O numero 77 esta posicao {}".format(jogo.index("77")))
